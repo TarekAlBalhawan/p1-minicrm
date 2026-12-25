@@ -1,0 +1,7 @@
+# FileMaker lock/tijdelijke bestanden
+*.fmp12.lck
+~*.fmp12
+
+# OS
+Thumbs.db
+.DS_Store
